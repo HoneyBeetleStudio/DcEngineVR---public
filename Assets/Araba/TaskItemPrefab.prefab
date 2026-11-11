@@ -67,8 +67,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: asdasdasda
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: bd24a5368c0840b48908bc7010c769b7, type: 2}
+  m_sharedMaterial: {fileID: 7552673323655668944, guid: bd24a5368c0840b48908bc7010c769b7, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -98,11 +98,12 @@ MonoBehaviour:
   m_enableAutoSizing: 1
   m_fontSizeMin: 0.5
   m_fontSizeMax: 0.6
-  m_fontStyle: 17
+  m_fontStyle: 16
   m_HorizontalAlignment: 1
   m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
+  m_characterHorizontalScale: 1
   m_wordSpacing: 0
   m_lineSpacing: 0
   m_lineSpacingMax: 0
@@ -114,7 +115,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -304,6 +305,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   checkbox: {fileID: 2436696274913770240}
   taskText: {fileID: 2062314918037337491}
+  activeColor: {r: 0.16, g: 0.85, b: 0.95, a: 1}
+  lockedColor: {r: 0.1, g: 0.28, b: 0.34, a: 1}
+  doneColor: {r: 0.2, g: 0.62, b: 0.36, a: 1}
 --- !u!1 &3729333748965143425
 GameObject:
   m_ObjectHideFlags: 0

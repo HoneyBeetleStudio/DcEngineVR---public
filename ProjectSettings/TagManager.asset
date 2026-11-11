@@ -5,6 +5,23 @@ TagManager:
   serializedVersion: 3
   tags:
   - Anchor
+  - Apron
+  - Glove
+  - Shoes
+  - Helmet
+  - Bolt
+  - Lift
+  - Matkap
+  - Conn1Connected
+  - Conn2Connected
+  - Conn3Connected
+  - Conn4Connected
+  - Conn5Connected
+  - Conn1Disconnected
+  - Conn2Disconnected
+  - Conn3Disconnected
+  - Conn4Disconnected
+  - Conn5Disconnected
   layers:
   - Default
   - TransparentFX
@@ -16,8 +33,8 @@ TagManager:
   - TetiklenenObje
   - DigerNesneler
   - 
-  - 
-  - 
+  - Thermal
+  - NormalView
   - 
   - 
   - 
@@ -51,3 +68,4 @@ TagManager:
   - Light Layer 5
   - Light Layer 6
   - Light Layer 7
+  m_MigratedRenderPipelines: []
